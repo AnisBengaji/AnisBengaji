@@ -1,284 +1,197 @@
- <div align="center">
+<div align="center">
 
 # Anis Bengaji
 
-### Cybersecurity Engineering Student | SOC & Detection Engineering | Cloud Security | DevSecOps
+**Cybersecurity Engineering Student — Threat Detection · Incident Response · Security Automation**
 
-**Building intelligent security systems. Detecting threats. Automating defense.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bengajianis)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:bengaji.anis@outlook.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](#)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge)](https://portfolio2-ruby-eta.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bengajianis/)
-[![GitHub](https://img.shields.io/badge/GitHub-AnisBengaji-181717?style=for-the-badge&logo=github)](https://github.com/AnisBengaji)
-
-📍 Ariana, Tunisia · 🎓 ESPRIT School of Engineering
-
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · anisbengaji</sub></p>
+<h1>Anis Bengaji</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>IT Student | Aspiring Cybersecurity Engineer
+Passionate about ethical hacking, and network security</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Ghazella · Building at Esprit</sub></p>
+<p><a href="https://github.com/anisbengaji">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/115508013?u=a552dc41764fb77296b84cb83bedc89135b69131&amp;v=4" width="180" alt="Anis Bengaji GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+### About
 
-I'm a final-year Cybersecurity Engineering student at **ESPRIT School of Engineering**, focused on building, securing, and automating modern security infrastructures.
+Network Infrastructure & Data Security engineering student at Esprit. I work on both sides of the fence — blue team (detection, SOC, automation) and red team (recon, exploitation, offensive tooling) — because understanding both makes me better at each.
 
-My work combines defensive and offensive security, with a particular interest in Security Operations Centers (SOC), threat detection, incident response, cloud security, and DevSecOps.
-
-I enjoy turning cybersecurity concepts into practical implementations — from deploying SIEM infrastructures and engineering detection rules to developing AI-powered security systems and automating incident response.
-
-- 🛡️ **Blue Team:** SOC Operations, SIEM, Threat Detection, Threat Hunting & Incident Response.
-- ⚙️ **Security Automation:** SOAR, Python scripting, automated remediation & security orchestration.
-- ☁️ **Cloud Security:** Microsoft Azure, Sentinel, cloud security posture management.
-- ☸️ **DevSecOps:** Kubernetes security, container security & secure CI/CD pipelines.
-- 🔍 **Offensive Security:** Web application penetration testing and vulnerability assessment.
-- 🤖 **AI for Cybersecurity:** RAG, local LLMs, anomaly detection & intelligent security automation.
-- 🎯 **Currently seeking:** Cybersecurity End-of-Studies Internship (PFE).
+Currently interning at RDI Espritech Cloud, building an AI-powered runtime security system for Kubernetes.
 
 ---
 
-## 🚀 Featured Projects
+### Focus Areas
 
-### 1. 🏦 Banking SOC — Automated Incident Response Ecosystem
-
-**SIEM · SOAR · Threat Intelligence · AI · Banking Security**
-
-Designed a SOC architecture tailored to banking security requirements.
-
-**Technologies:**
-`Wazuh` `Suricata` `ELK` `T-Pot` `Shuffle` `TheHive` `Cortex` `RAG`
-
-- Integrated SIEM, IDS/IPS, threat intelligence, and SOAR capabilities.
-- Developed automated incident response workflows and alert enrichment.
-- Designed a RAG-powered AI assistant for security analysis and incident reporting.
-- Implemented compliance-oriented reporting workflows aligned with PCI DSS and ISO 27001.
-- Targeted improvements of approximately 70% in MTTD and 65% in MTTR through automated playbooks and real-time alerting.
-
-### 2. ☸️ AI-Powered Kubernetes Runtime Security
-
-**Machine Learning · Kubernetes · Runtime Security · AI**
-
-An autonomous security system designed to detect abnormal container behavior and automatically respond to potential threats.
-
-**Repository:** [kubryon](https://github.com/AnisBengaji/kubryon)
-
-**Technologies:**
-`Python` `Kubernetes` `Falco` `Cilium` `Random Forest` `Ollama` `Docker`
-
-- Integrated Falco runtime monitoring with a machine-learning detection pipeline.
-- Developed a Random Forest classifier to distinguish suspicious behavior from benign activity.
-- Implemented automated pod isolation and remediation through Kubernetes and Cilium.
-- Integrated a local LLM using Ollama to generate SOC-style incident explanations.
-- Used RAG to provide relevant Falco rules, MITRE ATT&CK context, and remediation information.
-- Achieved 95.3% precision and 93.8% recall during live testing on scripted attack sessions.
-
-### 3. 🖥️ SOC Homelab — Detection & Monitoring
-
-**SIEM · Network Security · Active Directory · SOAR**
-
-A virtualized SOC environment designed to practice threat detection, log analysis, and incident response across network and endpoint layers.
-
-**Repository:** [Detection-Monitoring-homelab](https://github.com/AnisBengaji/Detection-Monitoring-homelab)
-
-**Technologies:**
-`Splunk` `Suricata` `Sysmon` `pfSense` `Active Directory` `n8n` `Kali Linux`
-
-- Deployed a SOC environment across 6 virtual machines and 5 VLANs.
-- Integrated Active Directory, Sysmon, Suricata, and Splunk for multi-source log correlation.
-- Simulated adversary techniques and mapped detected activities to MITRE ATT&CK.
-- Developed an automated SOAR pipeline using n8n and Splunk webhooks.
-- Automated threat classification, IP blocking through pfSense, and Discord notifications.
-
-### 4. 🔐 DevSecOps — Secure CI/CD Pipeline
-
-**Application Security · CI/CD · Vulnerability Management**
-
-Transformed a standard DevOps workflow into a security-focused CI/CD pipeline integrating automated security controls.
-
-**Repository:** [DevSecOps](https://github.com/AnisBengaji/DevSecOps)
-
-**Technologies:**
-`Jenkins` `Gitleaks` `SonarQube` `Semgrep` `Grype` `Trivy` `Checkov` `OWASP ZAP` `DefectDojo`
-
-- Integrated automated secret scanning, SAST, SCA, container scanning, and IaC security.
-- Implemented shift-left security using pre-commit hooks.
-- Centralized security findings through DefectDojo.
-- Configured security quality gates to prevent deployment when critical or high vulnerabilities are detected.
-- Implemented vulnerability remediation and risk-based acceptance workflows.
-
-### 5. ☁️ Azure Cloud SOC — Detection & Auto-Remediation
-
-**Cloud Security · SIEM · Detection Engineering**
-
-Built a cloud SOC environment using Microsoft Sentinel to detect suspicious activity and automate security responses.
-
-**Repository:** [Azure-Cloud-SOC-Lab](https://github.com/AnisBengaji/Azure-Cloud-SOC-Lab)
-
-**Technologies:**
-`Microsoft Sentinel` `KQL` `Azure Logic Apps` `Microsoft Defender` `ARM Templates` `Prowler`
-
-- Developed 9 KQL analytics rules and correlation logic covering 6 MITRE ATT&CK tactics.
-- Simulated cloud attack techniques using Kali Linux and Azure CLI.
-- Implemented detection-as-code using ARM templates.
-- Developed automated remediation playbooks using Azure Logic Apps.
-- Automated responses to exposed storage accounts and insecure network configurations.
-- Assessed cloud security posture against CIS Azure Benchmark recommendations using Prowler.
-
-### 6. 🔍 Web Application Penetration Testing
-
-**Offensive Security · OWASP Top 10 · Web Application Security**
-
-Performed hands-on penetration testing against intentionally vulnerable applications.
-
-**Repository:** [owasp-top10-pentest](https://github.com/AnisBengaji/owasp-top10-pentest)
-
-**Technologies:**
-`Burp Suite` `Nmap` `Python` `Kali Linux` `OWASP Juice Shop` `DVWA` `ModSecurity`
-
-- Identified and documented 13 vulnerabilities across all 10 OWASP Top 10 categories.
-- Assessed SQL Injection, Broken Access Control, SSRF, JWT-related weaknesses, and business logic vulnerabilities.
-- Developed Python automation for reconnaissance and vulnerability retesting.
-- Integrated ModSecurity and OWASP Core Rule Set to evaluate defensive detection and blocking.
-
-### 7. ⚡ Automated SOC Pipeline — Wazuh & VirusTotal
-
-**Security Automation · File Integrity Monitoring · Threat Intelligence**
-
-**Repository:** [Automated-SOC-Pipeline-Wazuh-Active-Response-VirusTotal](https://github.com/AnisBengaji/Automated-SOC-Pipeline-Wazuh-Active-Response-VirusTotal)
-
-**Technologies:**
-`Wazuh` `VirusTotal API` `Python` `Bash` `Linux`
-
-- Implemented real-time file integrity monitoring using Wazuh.
-- Automated file hash extraction and reputation checks through VirusTotal.
-- Integrated Wazuh Active Response for automated handling of confirmed threats.
-
-### 8. 🌐 Secure Virtual Infrastructure
-
-**Network Security · Infrastructure Hardening · Monitoring**
-
-**Repository:** [Virtualisation-project](https://github.com/AnisBengaji/Virtualisation-project)
-
-**Technologies:**
-`pfSense` `Linux` `Windows` `OpenVPN` `Wazuh` `Docker` `Prometheus` `Grafana`
-
-- Designed and secured a virtual infrastructure integrating Windows, Ubuntu, FreeNAS, and containerized services.
-- Configured network security and remote access using pfSense and OpenVPN.
-- Integrated Wazuh, Prometheus, and Grafana for security monitoring and infrastructure observability.
-
-### 9. 🌐 Network Reconnaissance Tool
-
-**Networking · Python · Security Automation**
-
-**Repository:** [network-recon-tool](https://github.com/AnisBengaji/network-recon-tool)
-
-**Technologies:**
-`Python` `Nmap` `WHOIS` `DNS`
-
-- Developed an integrated reconnaissance tool combining Nmap scanning, WHOIS information, and DNS enumeration.
-- Automated network and domain information collection.
-- Implemented structured report generation.
+- **Threat Detection & SOC** — Wazuh, Splunk, ELK, Suricata, Sysmon, Falco
+- **Incident Response & SOAR** — TheHive, Cortex, Shuffle, n8n
+- **Offensive Security** — Kali Linux, Metasploit, Nmap, Atomic Red Team, MITRE ATT&CK
+- **Cloud & Infrastructure Security** — Kubernetes, Docker, Cilium, pfSense
 
 ---
 
-## 🧰 Technical Skills
+### Featured Projects
 
-### Security Operations & Detection Engineering
+| Project | Description |
+|---|---|
+| **[Banking SOC — Automated Incident Response](https://github.com/AnisBengaji)** | Next-gen SOC for banking, integrating Wazuh/Suricata/ELK detection with Shuffle/TheHive/Cortex SOAR automation and a RAG-powered incident-reporting assistant. |
+| **[AI-Powered Kubernetes Runtime Security](https://github.com/AnisBengaji)** | Autonomous runtime security system combining Falco, Isolation Forest anomaly detection, and Cilium-based remediation, with a local LLM generating SOC-style incident explanations. |
+| **[SOC Homelab — Detection & Monitoring](https://github.com/AnisBengaji)** | Virtualized SOC with Splunk, Suricata, and Sysmon, driven by an n8n SOAR pipeline for automated threat classification and response. |
+| **[Automated SOC Pipeline — Wazuh + VirusTotal](https://github.com/AnisBengaji)** | Real-time file integrity monitoring with automated malware triage and removal via the VirusTotal API. |
 
-`Wazuh` `Splunk` `ELK Stack` `Microsoft Sentinel` `Suricata` `Snort` `Sysmon` `Falco` `MITRE ATT&CK` `Threat Hunting` `Log Analysis`
-
-### Incident Response & SOAR
-
-`TheHive` `Cortex` `Shuffle` `n8n` `VirusTotal` `Incident Response` `Security Automation`
-
-### Offensive Security & Application Security
-
-`Kali Linux` `Burp Suite` `Nmap` `Metasploit` `OWASP Top 10` `OWASP ZAP` `sqlmap` `Gobuster` `ModSecurity`
-
-### Cloud & DevSecOps
-
-`Microsoft Azure` `Microsoft Defender for Cloud` `Azure Logic Apps` `KQL` `Prowler` `Kubernetes` `Docker` `Cilium` `Terraform` `Ansible` `Jenkins`
-
-### AI & Machine Learning
-
-`Python` `RAG` `Ollama` `Random Forest` `Isolation Forest` `Anomaly Detection` `LLMs`
-
-### Programming & Scripting
-
-`Python` `Bash` `Java` `C++` `JavaScript` `PHP` `SQL`
-
-### Systems & Infrastructure
-
-`Linux` `Windows` `Active Directory` `VMware` `VirtualBox` `pfSense` `OpenVPN` `TCP/IP`
+*(Replace the links above with the direct repo URLs once they're public.)*
 
 ---
 
-## 💼 Professional Experience
+### Tech Stack
 
-**Engineering Internship — Cybersecurity & Cloud Security**
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-Esprit-Cloud R&D
+**Security & Infrastructure**
+![Wazuh](https://img.shields.io/badge/Wazuh-1A2C4E?style=flat-square)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Suricata](https://img.shields.io/badge/Suricata-E53935?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-008000?style=flat-square)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-- Designed an autonomous ML-driven runtime security system for Kubernetes.
-- Integrated Falco for runtime threat detection and Cilium for network-level enforcement.
-- Developed machine-learning-based anomaly detection and automated remediation.
-- Integrated a local LLM to generate SOC-style incident reports.
-
-**Corporate Immersion Internship — Technical Department**
-
-Tunisie Telecom
-
-- Supported Network Operations Center activities, including network traffic monitoring and incident resolution.
-- Developed a customer request analytics dashboard using React.js and Chart.js.
-- Integrated a Spring Boot REST API with Spring Data JPA and MySQL.
-
----
-
-## 🏅 Certifications
-
-- Cisco — Ethical Hacker
-- Cisco — Cyber Threat Management
-- Cisco — CyberOps Associate
-- Security Blue Team — Blue Team Junior Analyst
-- Fortinet — Fortinet Certified Associate in Cybersecurity
-- Red Team Leaders — Certified Red Team Operations Management (CRTOM)
-- AWS — Cloud Security Foundations
-- Hack & Fix — Certified Phishing Prevention Specialist
+**Tools**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 ---
 
-## 🏆 Awards
+### Certifications
 
-**First Prize — Integrated NIDS Project**
-
-🏅 13th Bal des Projets — ESPRIT, 2026
-
-Awarded first place for the Integrated Network Infrastructure and Data Security project.
+Cisco Ethical Hacker · Cisco Cyber Threat Management · Cisco CyberOps Associate · Security Blue Team (Blue Team Junior Analyst) · Fortinet Certified Associate in Cybersecurity · CRTOM (Red Team Leaders) · Certified Phishing Prevention Specialist (Hack & Fix)
 
 ---
-
-## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AnisBengaji&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnisBengaji&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=AnisBengaji&theme=tokyonight&hide_border=true" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AnisBengaji&theme=dark&hide_border=true&count_private=false)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AnisBengaji&theme=dark&hide_border=true&layout=compact)
 
 </div>
+<h2>What teams can evaluate quickly</h2>
 
----
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Dart · JavaScript · Twig</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>15 repositories · 5 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>103 contributions · 17 active days</p></td>
+</tr>
+</table>
 
-## 📫 Let's Connect
+<p><sub>IT Student | Aspiring Cybersecurity Engineer
+Passionate about ethical hacking, and network security</sub></p>
 
-I'm open to cybersecurity internships, technical collaborations, and opportunities involving SOC operations, threat detection, incident response, cloud security, and DevSecOps.
+<h2>Proof at a glance</h2>
 
-- 🌐 **Portfolio:** https://portfolio2-ruby-eta.vercel.app/
-- 💼 **LinkedIn:** https://www.linkedin.com/in/bengajianis/
-- 📧 **Email:** bengaji.anis@outlook.com
-- 💻 **GitHub:** https://github.com/AnisBengaji
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>15</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>103</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>112</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-<div align="center">
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anisbengaji"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Anis Bengaji GitHub proof metrics" />
+</picture></a>
+</p>
 
-**Building, learning, and securing — one project at a time.**
+<h2>Selected work</h2>
 
-</div>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&repos=anisbengaji%2FAPPDesktop-SmartFabLab%2Canisbengaji%2FfitnessApp-Mobile%2Canisbengaji%2FAnisBengaji%2Canisbengaji%2Fowasp-top10-pentest&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&repos=anisbengaji%2FAPPDesktop-SmartFabLab%2Canisbengaji%2FfitnessApp-Mobile%2Canisbengaji%2FAnisBengaji%2Canisbengaji%2Fowasp-top10-pentest&v=recruiter-projects-1&mode=dark" width="100%" alt="Anis Bengaji selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/AnisBengaji/APPDesktop-SmartFabLab">APPDesktop-SmartFabLab</a></h3>
+<p>desktop app made with Qt/C++ :a comprehensive and intuitive solution for optimizing the management of digital fabrication spaces. Designed for Fab Lab</p>
+<p><sub>C++ · ⭐ 2 · 🍴 0</sub></p>
+<p><a href="https://github.com/AnisBengaji/APPDesktop-SmartFabLab">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/AnisBengaji/fitnessApp-Mobile">fitnessApp-Mobile</a></h3><p>fitness app designed to help you track, train, and transform your body. Whether you're a beginner or a fitness enthusiast, our app provides personali</p><p><sub>Dart · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/AnisBengaji/AnisBengaji">AnisBengaji</a></h3><p>hello this is my profile</p><p><sub>Open source · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/AnisBengaji/owasp-top10-pentest">owasp-top10-pentest</a></h3><p>Hands-on web app pentest of OWASP Juice Shop &amp; DVWA — 13 findings across all 10 OWASP Top 10, with WAF detection validation and a Python automation to</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Anis Bengaji technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Dart</strong><br /><sub>27% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>24% of public code</sub></td>
+<td width="20%" align="center"><strong>Twig</strong><br /><sub>12% of public code</sub></td>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>9% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>9% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Anis Bengaji contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/anisbengaji">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Anis Bengaji · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=anisbengaji">GitSkins</a></sub></p>
