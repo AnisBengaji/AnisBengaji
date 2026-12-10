@@ -105,24 +105,6 @@ Focused on SOC Operations, Threat Detection, Incident Response & Security Automa
 </tr>
 </table>
 
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Anis Bengaji technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>SIEM & Detection</strong><br /><sub>Splunk · Wazuh · ELK · Sentinel · Suricata</sub></td>
-<td width="25%" align="center"><strong>SOAR & Automation</strong><br /><sub>TheHive · Cortex · Shuffle · n8n · VirusTotal</sub></td>
-<td width="25%" align="center"><strong>Cloud & DevSecOps</strong><br /><sub>Azure · Kubernetes · Docker · Terraform · Ansible</sub></td>
-<td width="25%" align="center"><strong>Programming</strong><br /><sub>Python · Bash · Java · C++ · SQL</sub></td>
-</tr>
-</table>
-
 <h2>Focus areas</h2>
 
 <table width="100%">
