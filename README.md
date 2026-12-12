@@ -136,16 +136,7 @@ Focused on SOC Operations, Threat Detection, Incident Response & Security Automa
 Cisco Ethical Hacker · Cisco Cyber Threat Management · Cisco CyberOps Associate · Security Blue Team Junior Analyst · Fortinet Certified Associate in Cybersecurity · Certified Red Team Operations Management (CRTOM) · Certified Phishing Prevention Specialist
 </p>
 
-<h2>Consistency signal</h2>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=anisbengaji&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115508013%3Fu%3Da552dc41764fb77296b84cb83bedc89135b69131%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Anis Bengaji contribution activity" />
-</picture>
-</p>
-
-<hr />
 
 <table width="100%">
 <tr>
