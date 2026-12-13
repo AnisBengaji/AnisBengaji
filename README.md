@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · anisbengaji</sub></p>
 <h1>Anis Bengaji</h1>
-<h2>Cybersecurity Engineer · SOC & DevSecOps</h2>
+<h2>Cybersecurity Engineer</h2>
 <p>Final-year Cybersecurity Engineering Student at ESPRIT<br/>
 Focused on SOC Operations, Threat Detection, Incident Response & Security Automation.</p>
 <p><strong>🏆 1st Prize — 13th Bal des Projets, ESPRIT (NEXT-GEN SOC)</strong></p>
